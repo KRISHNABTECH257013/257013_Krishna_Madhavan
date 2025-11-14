@@ -1,0 +1,296 @@
+BlackNovember
+Get 66% off PRO
+
+Are you struggling to build your coding confidence or land your first job?
+Fast-track to your first pay-check.
+
+Ends in 00h:00m:00s
+Start PRO <https://programiz.pro/offer/black-november-2025?
+utm_source=programiz_compiler&utm_medium=referral&utm_audience=ORGANIC-
+FREEMIUM&utm_campaign=offer-black-november-
+sale&utm_content=interests_extended_month&utm_term=sticky_banner_launch>
+Start PRO <https://programiz.pro/offer/black-november-2025?
+utm_source=programiz_compiler&utm_medium=referral&utm_audience=ORGANIC-
+FREEMIUM&utm_campaign=offer-black-november-
+sale&utm_content=interests_extended_month&utm_term=sticky_banner_launch>
+
+{}
+Programiz Logo <https://www.programiz.com/>
+
+Programiz Logo <https://www.programiz.com/>
+
+
+  Online SQL Editor
+
+
+  Online SQL Editor
+
+AD
+
+    
+      
+        
+          
+        
+        
+          
+        
+        
+          
+        
+        
+          
+        
+        
+          
+          
+        
+        
+          
+        
+        
+          
+        
+      
+      
+        
+        
+        
+      
+    
+  
+
+Interactive SQL Course <https://programiz.pro/course/learn-sql-basics?
+utm_source=compiler-nav&utm_campaign=programiz&utm_medium=referral>
+
+Hamburger Icon
+
+
+      Customers [-]
+
+  *
+    customer_id[int]
+  *
+    first_name[varchar(100)]
+  *
+    last_name[varchar(100)]
+  *
+    age[int]
+  *
+    country[varchar(100)]
+
+
+      Orders [-]
+
+  *
+    order_id[integer]
+  *
+    item[varchar(100)]
+  *
+    amount[integer]
+  *
+    customer_id[integer]
+
+
+      Shippings [-]
+
+  *
+    shipping_id[integer]
+  *
+    status[integer]
+  *
+    customer[integer]
+
++ Import SQL
+
+Hamburger Icon
+
+
+      Customers [-]
+
+  *
+    customer_id[int]
+  *
+    first_name[varchar(100)]
+  *
+    last_name[varchar(100)]
+  *
+    age[int]
+  *
+    country[varchar(100)]
+
+
+      Orders [-]
+
+  *
+    order_id[integer]
+  *
+    item[varchar(100)]
+  *
+    amount[integer]
+  *
+    customer_id[integer]
+
+
+      Shippings [-]
+
+  *
+    shipping_id[integer]
+  *
+    status[integer]
+  *
+    customer[integer]
+
++ Import SQL
+
+
+    Input
+
+  *
+
+  *
+
+  *
+
+Run SQL
+
+​x
+ 
+
+-- Online SQL Editor to Run SQL Online.
+
+-- Use the editor to create new tables, insert data and all other SQL operations.
+
+import sqlite3
+
+​
+
+# create in-memory database
+
+conn = sqlite3.connect(":memory:")
+
+cur = conn.cursor()
+
+​
+
+# ----- CREATE TABLE -----
+
+cur.execute("""
+
+CREATE TABLE EMPLOYEE (
+
+    empId INTEGER PRIMARY KEY,
+
+    name TEXT NOT NULL,
+
+    dept TEXT NOT NULL
+
+);
+
+""")
+
+​
+
+# ----- INSERT VALUES -----
+
+cur.execute("INSERT INTO EMPLOYEE VALUES (1, 'Clark', 'Sales');")
+
+cur.execute("INSERT INTO EMPLOYEE VALUES (2, 'Dave', 'Accounting');")
+
+cur.execute("INSERT INTO EMPLOYEE VALUES (3, 'Ava', 'Sales');")
+
+cur.execute("INSERT INTO EMPLOYEE VALUES (4, 'Rachit', 'Student');")
+
+cur.execute("INSERT INTO EMPLOYEE VALUES (5, 'Abhay', 'Accounting');")
+
+cur.execute("INSERT INTO EMPLOYEE VALUES (6, 'Vishal', 'Teacher');")
+
+cur.execute("INSERT INTO EMPLOYEE VALUES (7, 'Rohini', 'Teacher');")
+
+​
+
+# ----- SELECT RANGE QUERY -----
+
+cur.execute("""
+
+SELECT * FROM EMPLOYEE 
+
+WHERE empId >= 2 AND empId <= 5;
+
+""")
+
+​
+
+rows = cur.fetchall()
+
+​
+
+# ----- PRINT RESULTS -----
+
+print("empId | name    | dept")
+
+print("--------------------------")
+
+for row in rows:
+
+    print(row)
+
+​
+
+conn.close()
+
+​
+
+
+    Output
+
+first_name	age
+John	31
+Robert	22
+David	22
+John	25
+Betty	28
+
+OutputAvailable Tables
+first_name	age
+John	31
+Robert	22
+David	22
+John	25
+Betty	28
+
+
+    Available Tables
+
+
+      Customers
+
+customer_id	first_name	last_name	age	country
+1	John	Doe	31	USA
+2	Robert	Luna	22	USA
+3	David	Robinson	22	UK
+4	John	Reinhardt	25	UK
+5	Betty	Doe	28	UAE
+
+
+      Orders
+
+order_id	item	amount	customer_id
+1	Keyboard	400	4
+2	Mouse	300	4
+3	Monitor	12000	3
+4	Keyboard	400	1
+5	Mousepad	250	2
+
+
+      Shippings
+
+shipping_id	status	customer
+1	Pending	2
+2	Pending	4
+3	Delivered	3
+4	Pending	5
+5	Delivered	1
+
+Online SQL Editor
+
